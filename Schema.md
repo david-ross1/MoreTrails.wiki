@@ -1,9 +1,24 @@
+## Users
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
 | fname           | string    | not null                  |
 | lname           | string    | not null                  |
 | email           | string    | not null, indexed, unique |
-| session_token   | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
+| session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+---
+## Trails
+| column name    | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| name           | string    | not null, indexed, unique |
+| description    | text      |                           |
+| distance       | float     | not null                  |
+| elevation_gain | integer   | not null                  |
+| park_id        |           | not null, indexed.        |
+| route_type     | string    | not null                  |
+| created_at     | datetime  | not null                  |
+| updated_at     | datetime  | not null                  |
