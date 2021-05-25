@@ -27,4 +27,4 @@
 ## 6. Search parks and trails (TBD 1.5 days)
   + Users can perform a text search for parks/trails
 ---
-### 7. Production README (TBD 0.5 days)
+## 7. Production README (TBD 0.5 days)
