@@ -22,3 +22,15 @@
 | route_type     | string    | not null                  |
 | created_at     | datetime  | not null                  |
 | updated_at     | datetime  | not null                  |
+---
+## Parks
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| description | text      |                       |
+| acreage     | integer   | not null              |
+| contact     | integer   | not null              |
+| park_type   | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
