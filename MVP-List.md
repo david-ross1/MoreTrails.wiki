@@ -1,5 +1,5 @@
 
-AltRoutes, an **__All Trails__** clone, is a super cool thing.
+AltRoutes, an **__All Trails_** clone, is a super cool thing.
 
 ### 1. Hosting on Heroku (TBD)
 
