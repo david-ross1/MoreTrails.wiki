@@ -1,7 +1,6 @@
 # Alt Routes
 ---
-#### AltRoutes is an [**_All Trails_**](https://www.alltrails.com) clone where users can get connected to the outdoors and discover parks and trails.
----
+#### AltRoutes is an [**_All Trails_**](https://www.alltrails.com) clone where users can connect with nature exploring parks and trails, and contribute photos and comments from their journey.
 ## 1. Hosting on Heroku (TBD)
 ---
 ## 2. New account creation, login, and guest/demo login TBD, 2 days)
