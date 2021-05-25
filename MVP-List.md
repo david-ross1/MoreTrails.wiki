@@ -1,27 +1,27 @@
 
-AltRoutes, an ## **_All Trails_** clone, is a super cool thing.
+AltRoutes, an **_All Trails_** clone where users can get connected to the outdoors and discover parks and trails.
 
 ### 1. Hosting on Heroku (TBD)
 
 ### 2. New account creation, login, and guest/demo login TBD, 2 days)
   * Users can sign up, sign in, log out
   + Users can use a demo login to try the site
-  + Users can't use certain features without logging in (creating chirps & likes)
+  + Users can't use certain features without logging in (commenting/reviewing)
 
-### 3. Chirps TBD, 2 days)
-  + Logged in users can create chirps
-  + Users can view a list chirps
-  + Logged in users can edit existing chirps
+### 3. Trails (TBD 2 days)
+  + Users can view trail information, descriptions, photos 
+  + Users can view a map 
+  + Users can get directions to location
 
-### 4. Like TBD, 2 days)
-  + Logged in users can 'like' chirps
-  + The like count is displayed for each chirp
+### 4. Parks (TBD 2 days)
+  + Parks will have prominent description 
+  + Parks will list its trails with descriptions, photos, links
 
-### 5. Dashboard and Profile TBD, 1 day)
-  + Users have a private dashboard of other user's chirps
-  + Users have a public profile of their own chirps
+### 5. User reviews and photos (TBD 2 days)
+  + Users can submit reviews and photos 
+  + Users can delete or update their submitted photos 
 
-### 6. Search Users TBD, 1 day)
-  + Users can search for other users through text to see that user's profile
+### 6. Search parks and trails (TBD 1.5 days)
+  + Users can perform a text search for parks/trails
 
-### 7. Production README TBD, 0.5 days)
+### 7. Production README (TBD 0.5 days)
