@@ -1,6 +1,3 @@
-# MVP List 
-
-#  MVP List
 
 AltRoutes, an *All Trails* clone, is a super cool thing.
 
