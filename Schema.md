@@ -1,4 +1,4 @@
-## Users
+## `Users`
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -10,7 +10,7 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 ---
-## Trails
+## `Trails`
 | column name    | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
@@ -23,7 +23,7 @@
 | created_at     | datetime  | not null                  |
 | updated_at     | datetime  | not null                  |
 ---
-## Parks
+## `Parks`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -35,7 +35,7 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 ---
-## Photos
+## `Photos`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -45,7 +45,7 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 ---
-## Reviews
+## `Reviews`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
