@@ -15,8 +15,9 @@
   + Users can get directions to location
 ---
 ## 4. Parks (TBD 2 days)
-  + Parks will have prominent description 
+  + Parks will have description and details
   + Parks will list its trails with descriptions, photos, links
+  + Park photos
 ---
 ## 5. User reviews and photos (TBD 2 days)
   + Users can submit reviews and photos 
