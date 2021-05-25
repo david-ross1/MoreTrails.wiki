@@ -21,9 +21,6 @@
 ## 5. User reviews and photos (TBD 2 days)
   + Users can submit reviews and photos 
   + Users can delete or update their submitted photos 
-## 5. User reviews and photos (TBD 2 days)
-  + Users can submit reviews and photos 
-  + Users can delete or update their submitted photos 
 ---
 ## 6. Search parks and trails (TBD 1.5 days)
   + Users can perform a text search for parks/trails
