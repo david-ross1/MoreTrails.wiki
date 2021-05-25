@@ -36,14 +36,14 @@
 | `updated_at`  | datetime  | not null              |
 ---
 ## `Photos`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| `id          | integer   | not null, primary key |
-| `user_id     | integer   | not null, indexed     |
-| `trail_id    | integer   | not null, indexed     |
-| `caption     | integer   | not null              |
-| `created_at  | datetime  | not null              |
-| `updated_at  | datetime  | not null              |
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `user_id`     | integer   | not null, indexed     |
+| `trail_id`    | integer   | not null, indexed     |
+| `caption`     | integer   | not null              |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
 ---
 ## `Reviews`
 | column name   | data type | details               |
