@@ -44,3 +44,15 @@
 | caption     | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+---
+## Reviews
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, indexed     |
+| trail_id    | integer   | not null              |
+| rating      | integer   | not null              |
+| body        | text      | not null              |
+| date        | date      | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
