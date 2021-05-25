@@ -1,6 +1,6 @@
 # More Trails
 ---
-#### More Trails is an [**_All Trails_**](https://www.alltrails.com) clone where users connect with nature exploring parks and trails, and can contribute photos and comments from their journey.
+#### More Trails is an [**_All Trails_**](https://www.alltrails.com) clone that connects users with parks and trails, where they can contribute photos and comments from their visits.
 ## 1. Hosting on Heroku (TBD)
 ---
 ## 2. New account creation, login, and guest/demo login TBD, 2 days)
