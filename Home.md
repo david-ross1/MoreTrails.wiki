@@ -1,4 +1,4 @@
-#### Welcome to More Trails!
+### Welcome to More Trails!
 ---
 ##### live link
 + [MVP List](https://github.com/david-ross1/AltRoutes/wiki/MVP-List)
