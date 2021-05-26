@@ -86,13 +86,11 @@
            photos:{
               9:{
                   id: 9
-                  postDate: 2021-05-25,
-                  caption: "his park epitomizes what is lovable about California. Open public spaces close to urban centers, the opportunity to be out in the nature after only a short drive from the buzzing crowds.",
                   userId: 20,
                   trailId: 16
+                  caption: "his park epitomizes what is lovable about California. Open public spaces close to urban centers, the opportunity to be out in the nature after only a short drive from the buzzing crowds.",
               },
            },
-
     },
     ui: {
         loading: true/false
