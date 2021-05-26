@@ -17,7 +17,7 @@
                   id: 30,
                   fname: "Sean",
                   lname: "Connery",
-                  email: "becauseIshedshow@007.agent"
+                  email: "becauseIshedshow@doubleOh.seven"
                },
            },
            trails: {
