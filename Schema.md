@@ -13,8 +13,8 @@
 + index on `email, unique: true` 
 + index on `session_token, unique: true`
 ### Associations
-+ has_many `reviews` association 
-+ has_many `photos` association
++ has_many `reviews` 
++ has_many `photos` 
 + has_many visited_trails association on `trails`
 ---
 ## `Trails`
@@ -33,9 +33,9 @@
 ### Foreign keys
 + foreign key `park_id, indexed`, references `parks`
 ### Associations
-+ belongs_to `parks` association
++ belongs_to `parks` n
 + has_many visitors association on `users`
-+ has_many `reviews` association
++ has_many `reviews` 
 ---
 ## `Parks`
 | column name   | data type | details               |
@@ -49,7 +49,7 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 ### Associations
-+ has_many `trails` association
++ has_many `trails` 
 ---
 ## `Photos`
 | column name   | data type | details               |
@@ -64,8 +64,8 @@
 + foreign key `trail_id, indexed`, references `trails`
 + foreign key `user_id, indexed`, references `users`
 ### Associations
-+ belongs_to `users` association
-+ belongs_to `trails` association
++ belongs_to `users`
++ belongs_to `trails`
 ---
 ## `Reviews`
 | column name   | data type | details               |
@@ -82,5 +82,5 @@
 + foreign key `user_id, indexed`, references `users`
 + foreign key `trail_id, indexed`, references `trails`
 ### Associations
-+ belongs_to `users` association
-+ belongs_to `trails` association
++ belongs_to `users`
++ belongs_to `trails` 
