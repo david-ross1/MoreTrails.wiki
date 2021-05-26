@@ -1,7 +1,6 @@
-Welcome to the MoreTrails wiki!
-
-
-# More Trails Design Documents
+Live Site
+---
+Welcome to More Trails!
 
 + [MVP List](https://github.com/david-ross1/AltRoutes/wiki/MVP-List)
 + [Schema](https://github.com/david-ross1/MoreTrails/wiki/Schema)
