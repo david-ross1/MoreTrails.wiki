@@ -18,6 +18,7 @@
 | `description`    | text      |                           |
 | `distance`       | float     | not null                  |
 | `elevation_gain` | integer   | not null                  |
+| `difficulty`     | string    | not null                  |
 | `park_id`        |           | not null, indexed         |
 | `route_type`     | string    | not null                  |
 | `created_at`     | datetime  | not null                  |
