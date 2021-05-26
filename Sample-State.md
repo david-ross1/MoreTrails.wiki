@@ -97,8 +97,8 @@
         loading: true/false
     },
     errors: {
-        session: ["Incorrect username or password"],
-        reviewForm: ["Exceeded character limit"]
+        session: ["Incorrect username or password", "Email has already been taken],
+        reviewForm: ["Exceeded character limit", Form cannot be blank]
     },
     session: { currentUserId: 10 }
   
