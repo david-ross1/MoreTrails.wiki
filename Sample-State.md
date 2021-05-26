@@ -11,13 +11,13 @@
                   id: 20,
                   fname: "Burt",
                   lname: "Reynolds",
-                  email: "reverse_mortgage@badIdeas.noooo"
+                  email: "reverse_mortgage@badidea.noooo"
                },
                30: {
                   id: 30,
                   fname: "Sean",
                   lname: "Connery",
-                  email: "becauseIshedshow@doubleOh.seven"
+                  email: "becauseIshedshow@00.seven"
                },
            },
            trails: {
@@ -100,4 +100,5 @@
         reviewForm: ["Exceeded character limit"]
     },
     session: { currentUserId: 10 }
+  
 }
