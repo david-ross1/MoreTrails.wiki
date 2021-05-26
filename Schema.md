@@ -9,6 +9,8 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
++ index on `email, unique: true` 
++ index on `session_token, unique: true`
 ---
 ## `Trails`
 | column name      | data type | details                   |
@@ -23,6 +25,7 @@
 | `route_type`     | string    | not null                  |
 | `created_at`     | datetime  | not null                  |
 | `updated_at`     | datetime  | not null                  |
++ foreign key `park_id, indexed`, references `parks`
 ---
 ## `Parks`
 | column name   | data type | details               |
@@ -45,6 +48,7 @@
 | `caption`     | integer   | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
++ foreign key `trail_id, indexed`, references `trails`
 ---
 ## `Reviews`
 | column name   | data type | details               |
@@ -57,3 +61,5 @@
 | `date`        | date      | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
++ foreign key `user_id, indexed`, references `users`
++ foreign key `trail_id, indexed`, references `trails`
