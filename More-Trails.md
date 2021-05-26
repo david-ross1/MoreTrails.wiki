@@ -1,6 +1,7 @@
----
 Welcome to More Trails!
+---
 ##### live link
+---
 + [MVP List](https://github.com/david-ross1/AltRoutes/wiki/MVP-List)
 + [Schema](https://github.com/david-ross1/MoreTrails/wiki/Schema)
 + [Sample State](https://github.com/david-ross1/AltRoutes/wiki/_new)
