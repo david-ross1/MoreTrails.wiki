@@ -9,8 +9,10 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
++ ### Foreign keys:
 + index on `email, unique: true` 
 + index on `session_token, unique: true`
+### Associations:
 + has_many `reviews` association 
 + has_many `photos` association
 + has_many visited_trails association on `trails`
