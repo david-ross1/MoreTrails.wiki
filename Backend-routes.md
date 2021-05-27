@@ -1,5 +1,6 @@
 ### __HTML__
 + `GET /` `StaticPagesController#root`
+---
 ### __API Endpoints__
 ### `session`
 + `POST /api/session` - log in
