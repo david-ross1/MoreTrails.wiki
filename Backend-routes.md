@@ -1,6 +1,6 @@
-# HTML
+# __HTML__
 + `GET /` `StaticPagesController#root`
-# API Endpoints
+# __API Endpoints__
 ### `session`
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
@@ -18,6 +18,6 @@
 + `POST /api/reviews` - create review
 + `PATCH /api/reviews/:id` - edit review
 + `DELETE /api/reviews/:id` - delete review
-## `photos`
+### `photos`
 + `GET /api/photos` - photos filtered by `data/params`
 + `POST` /api/photos` - create photo
