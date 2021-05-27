@@ -20,4 +20,4 @@
 + `DELETE /api/reviews/:id` - delete review
 ### `photos`
 + `GET /api/photos` - photos filtered by `data/params`
-+ `POST` /api/photos` - create photo
++ `POST /api/photos` - create photo
