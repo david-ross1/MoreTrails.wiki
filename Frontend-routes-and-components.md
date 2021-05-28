@@ -11,4 +11,5 @@
 * `/trail/:trailName`
   * `/TrailComponent`
     * `ReviewForm`
-      *`ReviewIndexItem` 
+      * `ReviewIndexItem` 
+
