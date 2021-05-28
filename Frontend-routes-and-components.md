@@ -1,2 +1,6 @@
 + `/`
-  + `test`
+  + `Homepage`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm` 
