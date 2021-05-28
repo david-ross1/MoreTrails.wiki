@@ -1,5 +1,6 @@
 * `/`
   * `Homepage`
+  * `SearchComponent`
 * `/login`
   * `SessionForm`
 * `/signup`
