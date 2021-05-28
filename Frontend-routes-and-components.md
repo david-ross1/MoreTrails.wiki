@@ -1,6 +1,14 @@
-+ `/`
-  + `Homepage`
+* `/`
+  * `Homepage`
 * `/login`
   * `SessionForm`
 * `/signup`
-  * `SessionForm` 
+  * `SessionForm`
+* `/parks/:parkName`
+  * `ParkComponent` 
+  * `TrailIndex` 
+    * `TrailIndexItem`
+* `/trail/:trailName`
+  * `/TrailComponent`
+    * `ReviewForm`
+      *`ReviewIndexItem` 
