@@ -7,7 +7,6 @@
 ### `users`
 + `GET /api/users/:id` - returns user information 
 + `POST /api/users` - sign up
-+ `PATCH /api/user/:id` - edit user information
 ### `trails`
 + `GET /api/trails` - returns relevant trails (filtered by `data/params`)
 + `GET /api/trails/:id` - returns trail 
