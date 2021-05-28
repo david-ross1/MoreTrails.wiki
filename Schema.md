@@ -9,33 +9,24 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-### Foreign keys
 + index on `email, unique: true` 
 + index on `session_token, unique: true`
-### Associations
-+ has_many `reviews` 
-+ has_many `photos` 
-+ has_many visited_trails association on `trails`
 ---
 ## `Trails`
-| column name      | data type | details                   |
-|------------------|-----------|---------------------------|
-| `id`             | integer   | not null, primary key     |
-| `name`           | string    | not null, indexed, unique |
-| `description`    | text      |                           |
-| `distance`       | float     | not null                  |
-| `elevation_gain` | integer   | not null                  |
-| `difficulty`     | string    | not null                  |
-| `park_id`        |           | not null, indexed         |
-| `route_type`     | string    | not null                  |
-| `created_at`     | datetime  | not null                  |
-| `updated_at`     | datetime  | not null                  |
-### Foreign keys
-+ foreign key `park_id, indexed`, references `parks`
-### Associations
-+ belongs_to `parks` n
-+ has_many visitors association on `users`
-+ has_many `reviews` 
+| column name      | data type | details                              |
+|------------------|-----------|--------------------------------------|
+| `id`             | integer   | not null, primary key                |
+| `name`           | string    | not null, indexed, unique            |
+| `description`    | text      |                                      |
+| `distance`       | float     | not null                             |
+| `elevation_gain` | integer   | not null                             |
+| `difficulty`     | string    | not null                             |
+| `park_id`        |           | not null, indexed, foreign key       |
+| `route_type`     | string    | not null                             |
+| `created_at`     | datetime  | not null                             |
+| `updated_at`     | datetime  | not null                             |
++ index on `park_id` 
++ `park_id` references `parks`
 ---
 ## `Parks`
 | column name   | data type | details               |
@@ -48,8 +39,6 @@
 | `park_type`   | string    | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
-### Associations
-+ has_many `trails` 
 ---
 ## `Photos`
 | column name   | data type | details               |
@@ -60,12 +49,11 @@
 | `caption`     | integer   | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
-### Foreign keys
-+ foreign key `trail_id, indexed`, references `trails`
-+ foreign key `user_id, indexed`, references `users`
-### Associations
-+ belongs_to `users`
-+ belongs_to `trails`
++ index on `trail_id`
++ `trail_id` references `trails`
++ index on `user_id` 
++ `user_id` references `users`
+
 ---
 ## `Reviews`
 | column name   | data type | details               |
@@ -78,9 +66,7 @@
 | `date`        | date      | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
-### Foreign keys
-+ foreign key `user_id, indexed`, references `users`
-+ foreign key `trail_id, indexed`, references `trails`
-### Associations
-+ belongs_to `users`
-+ belongs_to `trails` 
++ index on `user_id`
++ `user_id` references `users`
++ index on `trail_id`
++ `trail_id` references `trails`
