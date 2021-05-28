@@ -12,6 +12,7 @@
 + `GET /api/trails` - returns relevant trails (filtered by `data/params`)
 + `GET /api/trails/:id` - returns trail 
 ### `parks`
++ `GET /api/parks` - returns parks
 + `GET /api/parks/:id` - returns park
 ### `reviews`
 + `GET /api/users/:userId/reviews` - returns relevant reviews (filtered by `data/params`)
