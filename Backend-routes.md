@@ -5,9 +5,9 @@
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 ### `users`
-+ `GET /api/users/:id` - user profile 
-+ `POST /api/users` - sign up new user
-+ `PATCH /api/user/:id` - edit user
++ `GET /api/users/:id` - returns user information 
++ `POST /api/users` - sign up
++ `PATCH /api/user/:id` - edit user information
 ### `trails`
 + `GET /api/trails` - returns relevant trails (filtered by `data/params`)
 + `GET /api/trails/:id` - returns trail 
@@ -19,5 +19,5 @@
 + `PATCH /api/reviews/:id` - edit review
 + `DELETE /api/reviews/:id` - delete review
 ### `photos`
-+ `GET /api/photos` - photos filtered by `data/params`
 + `POST /api/photos` - create photo
++ `DELETE /api/photos/:id` - delete photo
