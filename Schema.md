@@ -23,6 +23,8 @@
 | `difficulty`     | string    | not null                       |
 | `park_id`        |           | not null, indexed, foreign key |
 | `route_type`     | string    | not null                       |
+| `lat`            | float     | not null                       |
+| `lon`            | float     | not null                       |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 + index on `park_id` 
@@ -36,6 +38,8 @@
 | `description` | text      |                                    |
 | `acreage`     | integer   | not null                           |
 | `contact`     | integer   | not null                           |
+| `lat`         | float     | not null                           |
+| `lon`         | float     | not null                           |
 | `park_type`   | string    | not null                           |
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
