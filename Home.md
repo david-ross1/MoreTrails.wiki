@@ -1,6 +1,6 @@
 ### Welcome to the More Trails wiki!
 ---
-##### live link
+##### [More Trails](https://more-trails.herokuapp.com/#/login)
 + [MVP List](https://github.com/david-ross1/AltRoutes/wiki/MVP-List)
 + [Schema](https://github.com/david-ross1/MoreTrails/wiki/Schema)
 + [Sample State](https://github.com/david-ross1/MoreTrails/wiki/Sample-State)
