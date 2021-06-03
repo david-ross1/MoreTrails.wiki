@@ -21,7 +21,7 @@
 | `distance`       | float     | not null                       |
 | `elevation_gain` | integer   | not null                       |
 | `difficulty`     | string    | not null                       |
-| `park_id`        |           | not null, indexed, foreign key |
+| `park_id`        | integer   | not null, indexed, foreign key |
 | `route_type`     | string    | not null                       |
 | `lat`            | float     | not null                       |
 | `lon`            | float     | not null                       |
